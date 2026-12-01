@@ -48,18 +48,9 @@
 
 ---
 
-## 📚 Estudos
+## 📚 Estudos atuais
 
 🤖 **i2a2** · Iniciando minha formação em inteligência artificial
-
-🛡️ **Santander - Cibersegurança do Zero à prática** · **DIO**  
-✅ **Concluído** · Nível básico · **37 horas**
-
-No curso, estudei como proteger sistemas e dados, identificar vulnerabilidades e responder a incidentes, conectando segurança ao desenvolvimento e à infraestrutura.
-
-- **Princípios da Cibersegurança** e fundamentos de proteção de sistemas e dados.
-- **Linux e Kali Linux** aplicados a laboratórios de segurança.
-- **Python, Medusa e fundamentos de IA** na trilha prática do programa.
 
 ---
 
@@ -94,12 +85,11 @@ No curso, estudei como proteger sistemas e dados, identificar vulnerabilidades e
 
 ## ☁️ Foco de desenvolvimento
 
-Tenho interesse em **back-end Java, computação em nuvem e DevOps**. Nos projetos pessoais e laboratórios, exploro APIs, integração de serviços, contêineres e observabilidade.
+Nos meus projetos pessoais e laboratórios, exploro **back-end com Java, computação em nuvem e DevOps**, com foco em APIs, integração de serviços, contêineres e observabilidade.
 
 Minha trajetória também inclui experiência no **Sicoob Do Vale** e na **SSA - São Salvador Alimentos**, além da certificação **CPA-20**.
 
-📬 **Contato:** [pliniobr33@gmail.com](mailto:pliniobr33@gmail.com)  
-🌐 **Portfólio:** [plinioportifolio.xyz](https://www.plinioportifolio.xyz)
+📬 **Contato:** [pliniobr33@gmail.com](mailto:pliniobr33@gmail.com)
 
 ---
 
@@ -107,7 +97,7 @@ Minha trajetória também inclui experiência no **Sicoob Do Vale** e na **SSA -
 
 🎵 Escutar música  
 🧠 Desenvolver projetos pessoais  
-🎮 Jogar games  
+🎮 Jogar videogame  
 ♟️ Jogar xadrez
 
 ---
@@ -122,5 +112,3 @@ Minha trajetória também inclui experiência no **Sicoob Do Vale** e na **SSA -
   <img src="https://github-stats-extended.vercel.app/api?username=plim7plim&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=2f81f7&amp;icon_color=2f81f7&amp;text_color=c9d1d9" alt="Estatísticas de Plínio Peixoto no GitHub" width="56%" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=plim7plim&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=2f81f7&amp;text_color=c9d1d9" alt="Linguagens mais utilizadas por Plínio Peixoto" width="40%" />
 </p>
-
-
