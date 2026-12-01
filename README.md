@@ -48,12 +48,14 @@
 
 ---
 
-## 📚 Estudos atuais
+## 📚 Estudos
+
+🤖 **i2a2** · Iniciando minha formação em inteligência artificial
 
 🛡️ **Santander - Cibersegurança do Zero à prática** · **DIO**  
-⏳ **Em andamento** · Nível básico · **37 horas**
+✅ **Concluído** · Nível básico · **37 horas**
 
-Estou ampliando meus estudos para entender como proteger sistemas e dados, identificar vulnerabilidades e responder a incidentes, conectando segurança ao desenvolvimento e à infraestrutura.
+No curso, estudei como proteger sistemas e dados, identificar vulnerabilidades e responder a incidentes, conectando segurança ao desenvolvimento e à infraestrutura.
 
 - **Princípios da Cibersegurança** e fundamentos de proteção de sistemas e dados.
 - **Linux e Kali Linux** aplicados a laboratórios de segurança.
